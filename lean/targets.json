@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-074132-BDC9-SharperAverageLatinRectangleExtensionRemainder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "66b63b44d8cd92b80a33b7e1428d516bc3f925e743bff598a4dcd604f19e5877",
+      "source": {
+        "revision": "09cead833dda7d8d78e31f227372234fe603c70e",
+        "path": "README.md",
+        "sha256": "24ad2d37a7e4d0a0c52f6b75b66287fe70e71cc138e099af260ce340392e2f3d",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Printed p. 40 (PDF p. 22), paragraph immediately after the proof of Theorem 6.4, on the second expansion. See Section 6, printed p. 36 (PDF p. 18), for uniformity.",
+        "prior_credit": "Godsil and McKay proved the two expansions in Theorem 6.4 and suggested the sharper remainder for the second expansion in the paragraph after its proof. Eric Li obtained quantitative rectangle counts in the sublinear range and a pointwise estimate for appended rows. Daniel Alex Mineev and Devin gave a closed-form relative asymptotic for counts at all admissible heights."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $L(k,n)$ count labelled $k\\times n$ Latin rectangles on $n$ symbols. Each row is a permutation of the symbols and each column has distinct entries. For a uniformly chosen such rectangle, the mean number of rows that can be appended is $\\overline E(k,n)=L(k+1,n)/L(k,n)$. Each $(k+1)\\times n$ rectangle is counted once by restricting it to its first $k$ rows and recording the last row.\n\nLet $P(k,n)$ be the displayed base of the second expansion in Theorem 6.4, before adding the remainder.\n\n$$\n\\begin{aligned}\nP(k,n)={}&1-\\frac{k}{n}\n+\\frac{k}{2n^2}-\\frac{k}{6n^3}\n+\\frac{k(7k-6)}{24n^4}\\\\\n&+\\frac{k(35k^2-10k-26)}{120n^5}\n+\\frac{k(210k^3+75k^2-464k+180)}{720n^6}.\n\\end{aligned}\n$$\n\nGodsil and McKay suggested that the remainder in this base might be $O(k^5/n^7)$. Does the following uniform bound hold? For every real $\\delta>0$ and every real $A>0$, there exist a real $C>0$ and a natural number $N$ such that for every positive integer $n\\ge N$ and every integer $k$ with $0\\le k<n$ and $k\\le A n^{1-\\delta}$, there is a real $e$ satisfying\n\n$$\n|e|\\le C\\frac{k^5}{n^7},\\qquad\nP(k,n)+e\\ge0,\\qquad\n\\overline E(k,n)=n!\\bigl(P(k,n)+e\\bigr)^n.\n$$",
+          "title": "Godsil and McKay’s suggested sharper remainder in the power formula for average Latin rectangle extensions",
+          "value": "The target fixes the precision of the base raised to the width in the formula for the mean extension count, uniformly at heights with a fixed positive power saving."
+        },
+        "zh": {
+          "statement": "设 $L(k,n)$ 为使用 $n$ 个符号且带标号的 $k\\times n$ 拉丁矩形数。每行是这些符号的一个排列，每列中的符号互不相同。等概率选取一个这样的矩形，其末尾可追加的行数的平均值为 $\\overline E(k,n)=L(k+1,n)/L(k,n)$。每个 $(k+1)\\times n$ 矩形恰好对应一个前 $k$ 行构成的矩形及一个可追加的末行。\n\n令 $P(k,n)$ 为定理 6.4 的第二个展开式中尚未加入余项的幂底。\n\n$$\n\\begin{aligned}\nP(k,n)={}&1-\\frac{k}{n}\n+\\frac{k}{2n^2}-\\frac{k}{6n^3}\n+\\frac{k(7k-6)}{24n^4}\\\\\n&+\\frac{k(35k^2-10k-26)}{120n^5}\n+\\frac{k(210k^3+75k^2-464k+180)}{720n^6}.\n\\end{aligned}\n$$\n\nGodsil 与 McKay 推测这个幂底的余项可能为 $O(k^5/n^7)$。以下一致估计是否成立？对每个实数 $\\delta>0$ 和每个实数 $A>0$，存在实数 $C>0$ 和自然数 $N$，使得对每个满足 $n\\ge N$ 的正整数 $n$ 以及每个满足 $0\\le k<n$ 和 $k\\le A n^{1-\\delta}$ 的整数 $k$，都存在实数 $e$ 满足下式。\n\n$$\n|e|\\le C\\frac{k^5}{n^7},\\qquad\nP(k,n)+e\\ge0,\\qquad\n\\overline E(k,n)=n!\\bigl(P(k,n)+e\\bigr)^n.\n$$",
+          "title": "Godsil 与 McKay 对拉丁矩形平均单行扩展数幂底余项的更强界的推测",
+          "value": "该命题精确规定以列数为指数的平均单行扩展数公式中幂底的误差，并要求误差界在行数上界含固定正幂节省的范围内一致成立。"
+        }
+      }
+    }
+  }
 }
